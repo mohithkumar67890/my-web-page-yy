@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="ta">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport"
+        content="wdth=device-width,initial-scale=1.0">
+        <title>my web page</title>
+        <style>
+            body {
+                font-family: Arial, Helvetica, sans-serif;
+                margin: 0;
+                padding: 0;
+                background: #f4f4f4;
+                color: #333;
+            }
+            header {
+                background: #4caf50;
+                color: white;
+                padding: 20px;
+                text-align: center;
+                font-size: 24px;
+            }
+
+            nav {
+                background: #333;
+                text-align: center;
+                padding: 10px;
+            }
+
+            nav a{
+                color: white;
+                text-decoration: none;
+                padding: 10px 20px;
+                display: inline-block;
+            }
+
+            nav a:hover{
+                background: #4caf50;
+            }
+
+            section{
+                padding: 20px;
+                text-align: center;
+            }
+
+            button{
+                padding: 10px 20px;
+                background: #4caf50;
+                color: white;
+                border: none;
+                font-size: 16px;
+                cursor: pointer;
+                margin-top: 20px;
+            
+            }
+        button :hover{
+            background: #45a049;
+
+        }
+        
+        footer{
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 10px;
+            position: fixed;
+            width: 100%;
+            bottom: 0;
+        }
+
+        </style>
+        </head>
+        <body>
+
+            <header>my new page</header>
+
+            <nav>
+                <a href="#about">I am a beggner</a>
+                <a href="#gallery">photos</a>
+                <a href="#contact">numbers</a>
+            </nav>
+
+            <section id="about">
+                <h2>brggners</h2>
+                <p>I am learn HTML,CSS,JS </p>
+                <button onclick="welcomemessage()">click</button>
+            </section>
+
+            <section id="gallery">
+                <h2>photos</h2>
+                <p>project image.</p>
+            </section>
+            
+            <section id="contact">
+                <h2>link</h2>
+                <p>Email:yourname@email.com</p>
+            </section>
+
+            <footer>
+                2025 my new web page
+            </footer>
+
+            <script>
+                function welcomemessage(){
+                    alert("WELCOME To My Webpage.");
+                }
+            </script>
+        </body>
+</html>
+
+
+
+
